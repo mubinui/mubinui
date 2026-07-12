@@ -1,20 +1,20 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto&weight=700&size=34&duration=4000&color=4285F4&center=true&vCenter=true&lines=Hi%2C+I'm+Mubin;Software+%26+AI+Engineer;NASA%2FMIT+Collaborator" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=700&size=34&duration=4000&color=4285F4&center=true&vCenter=true&lines=Hi%2C+I'm+Mubin;Software+%26+AI+Engineer;NASA%2FMIT+Collaborator" alt="Typing SVG" />
 
   <p><b>Engineer • Researcher • Builder • Trainer</b></p>
 
   <p>
-    <a href="https://mubinui.github.io"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/mubinuic/"><img src="https://img.shields.io/badge/LinkedIn-4285F4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:uic.mubin@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://mubinui.github.io"><img src="https://img.shields.io/badge/Portfolio-252525?style=flat-square&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/mubinuic/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:uic.mubin@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
 </div>
 
 ---
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" width="22" height="22" style="vertical-align: middle;" /> About
+### About
 
 I'm a results-driven **Software Engineer and AI Researcher** specializing in machine learning, computer vision, and NLP. With **4+ years of experience in applied R&D**, I seamlessly turn AI research into shipped products, internal platforms, and developer tools.
 
@@ -25,7 +25,7 @@ I'm a results-driven **Software Engineer and AI Researcher** specializing in mac
 
 ---
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" width="22" height="22" style="vertical-align: middle;" /> Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -54,11 +54,11 @@ I'm a results-driven **Software Engineer and AI Researcher** specializing in mac
 
 ---
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Google_Chrome_icon_%28February_2022%29.svg" width="22" height="22" style="vertical-align: middle;" /> Overview
+### Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mubinui&theme=transparent&hide_border=true&show_icons=true&title_color=4285F4&icon_color=EA4335" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mubinui&theme=transparent&hide_border=true&title_color=34A853&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mubinui&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mubinui&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 </div>
 
 <!--
