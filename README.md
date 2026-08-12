@@ -56,13 +56,6 @@ I'm a results-driven **Software Engineer and AI Researcher** specializing in mac
 
 ---
 
-### Overview
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=mubinui&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mubinui&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
-</div>
-
 <!--
 mubinui/mubinui is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
