@@ -54,7 +54,6 @@ I'm a results-driven **Software Engineer and AI Researcher** specializing in mac
 
 </div>
 
----
 
 <!--
 mubinui/mubinui is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
